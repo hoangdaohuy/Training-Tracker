@@ -44,6 +44,6 @@ Mục Upload HTML page là tính năng mới của Microsoft ([hướng dẫn](h
 File được đọc ngay trong trình duyệt trên máy bạn. Trang không gửi dữ liệu đi đâu, không lưu lại, và được khai báo để trình duyệt chặn kết nối mạng (Content-Security-Policy). Đóng trang là hết. Riêng file do nút **Lưu trang cho bộ phận xem** tạo ra thì có chứa dữ liệu.
 
 ## Nói trước
-Bản 1.2, miễn phí, không phải mã nguồn mở (xem [LICENSE](LICENSE)). Chưa đọc được bảng có tên khoá gộp ô trên hai dòng tiêu đề. Bảng mỗi khoá một cột thì chưa xét ngày hết hạn. Hãy đối chiếu vài người với file gốc trước khi báo cáo. Lỗi hoặc góp ý: mở [Issues](https://github.com/hoangdaohuy/Training-Tracker/issues), nhớ xoá tên thật trong file gửi kèm.
+Bản 1.2.1, miễn phí, không phải mã nguồn mở (xem [LICENSE](LICENSE)). Chưa đọc được bảng có tên khoá gộp ô trên hai dòng tiêu đề. Bảng mỗi khoá một cột thì chưa xét ngày hết hạn. Hãy đối chiếu vài người với file gốc trước khi báo cáo. Lỗi hoặc góp ý: mở [Issues](https://github.com/hoangdaohuy/Training-Tracker/issues), nhớ xoá tên thật trong file gửi kèm.
 
 Cùng tác giả: [SPC Tracker](https://github.com/hoangdaohuy/SPC-Tracker), vẽ biểu đồ và tính thống kê chất lượng.
