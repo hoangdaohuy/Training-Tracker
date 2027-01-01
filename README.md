@@ -18,7 +18,7 @@ Một trong hai kiểu, tên cột tiếng Việt hoặc tiếng Anh:
 
 | Kiểu | Ví dụ |
 |---|---|
-| Mỗi dòng một khoá | Mã NV, Họ tên, Bộ phận, Khoá học, Trạng thái, Ngày học |
+| Mỗi dòng một khoá | Mã NV, Họ tên, Bộ phận, Khoá học, Trạng thái, Ngày học, Ngày hết hạn (nếu có) |
 | Mỗi khoá một cột | Mã NV, Họ tên, Bộ phận, 5S, An toàn, PCCC (đánh x hoặc ghi ngày) |
 
 Nên có cột mã nhân viên, để hai người trùng tên không bị tính là một. Trong trang có nút **Tải file mẫu**. Nhận .xlsx, .xls, .xlsm, .csv. Trang đoán sai cột hay trạng thái thì mở "Cách đọc file" ở cuối trang để đổi.
@@ -26,6 +26,7 @@ Nên có cột mã nhân viên, để hai người trùng tên không bị tính
 ## Cách đếm
 - Một người là **đã học** khi xong hết các khoá đang lọc. Còn thiếu một khoá là **chưa học**.
 - Học lại cùng một khoá: có một lần đạt là tính xong.
+- Có cột **Ngày hết hạn** (chứng nhận an toàn, tay nghề): quá hạn thì tính là chưa học và ghi rõ "hết hạn". Hết hạn đúng hôm nay vẫn còn tính.
 - Ô trống tính là chưa học. Nếu ô trống nghĩa là không cần học, đổi sang "Không tính".
 - Ghi N/A, Miễn, Không cần thì không tính khoá đó cho người đó.
 
@@ -33,6 +34,6 @@ Nên có cột mã nhân viên, để hai người trùng tên không bị tính
 File được đọc ngay trong trình duyệt trên máy bạn. Trang không gửi dữ liệu đi đâu, không lưu lại, và được khai báo để trình duyệt chặn kết nối mạng (Content-Security-Policy). Đóng trang là hết.
 
 ## Nói trước
-Bản đầu 1.0, miễn phí, không phải mã nguồn mở (xem [LICENSE](LICENSE)). Chưa đọc được bảng có tên khoá gộp ô trên hai dòng tiêu đề. Hãy đối chiếu vài người với file gốc trước khi báo cáo. Lỗi hoặc góp ý: mở [Issues](https://github.com/hoangdaohuy/Training-Tracker/issues), nhớ xoá tên thật trong file gửi kèm.
+Bản 1.1, miễn phí, không phải mã nguồn mở (xem [LICENSE](LICENSE)). Chưa đọc được bảng có tên khoá gộp ô trên hai dòng tiêu đề. Bảng mỗi khoá một cột thì chưa xét ngày hết hạn. Hãy đối chiếu vài người với file gốc trước khi báo cáo. Lỗi hoặc góp ý: mở [Issues](https://github.com/hoangdaohuy/Training-Tracker/issues), nhớ xoá tên thật trong file gửi kèm.
 
 Cùng tác giả: [SPC Tracker](https://github.com/hoangdaohuy/SPC-Tracker), vẽ biểu đồ và tính thống kê chất lượng.
